@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="./Banner.svg" width="100%" alt="Sebastian Lopez — Frontend Developer"/>
+<img src="./banner.svg" width="100%" alt="Sebastian Lopez — Frontend Developer"/>
 
 <br/>
 
